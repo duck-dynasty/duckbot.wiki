@@ -6,6 +6,8 @@ Bugs and Features
 * [Day Announcements](#day-announcements)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
+* [DuckBoard](#duckboard)
+* [GitHub](#github)
 
 Day Announcements
 -----------------
@@ -18,3 +20,11 @@ DuckBot kindly corrects the spelling of _bitcoin_ to _magic beans_.
 Kubernetes
 ----------
 DuckBot kindly corrects the spelling of _k8s_ to _kubernetes_. Additionally, DuckBot corrects the spelling of _kubernetes_ to _k8s_.
+
+DuckBoard
+-----
+DuckBot has a very small chance to react to any message with 🦆 .
+
+GitHub
+------
+Run the `!duck` command to have DuckBot give you a link to this GitHub repository.
