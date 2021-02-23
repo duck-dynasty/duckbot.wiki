@@ -15,6 +15,7 @@ Bugs and Features
 Command Overview
 ----------------
 * `!day` - announces the day of the week, see [Day Announcements](#day-announcements)
+* `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
 
 Day Announcements
