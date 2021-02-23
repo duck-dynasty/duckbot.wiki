@@ -7,6 +7,7 @@ Bugs and Features
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [Josip Broz Tito](#josip-broz-tito)
+* [Typo Correction](#typo-correction)
 * [DuckBoard](#duckboard)
 * [Robot](#robot)
 * [GitHub](#github)
@@ -32,6 +33,17 @@ DuckBot kindly corrects the spelling of _k8s_ to _kubernetes_. Additionally, Duc
 Josip Broz Tito
 ---------------
 Heeeyyyy Mr. Tito! DuckBot will react to messages containing the custom `:tito:` emoji with all the country flags of the formally Yugoslavian countries. DuckBot will do the same when someone reacts with `:tito:`.
+
+Typo Correction
+---------------
+DuckBot will attempt to correct typos a user's previous message when they send _fuck_. For example,
+
+> Human: I wanted to eat teh duck wiht thier creamy sauce.  
+> Human: fuck  
+> DuckBot:
+>    > I wanted to eat the duck with their creamy sauce.  
+>
+>     There, I fixed it for you, @Human!
 
 DuckBoard
 -----
