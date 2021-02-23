@@ -7,4 +7,7 @@ Bugs and Features
 
 
 <a name="announce-day"/>
-## Day Announcements
+
+Day Announcements
+-----------------
+Brother.
