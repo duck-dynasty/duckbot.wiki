@@ -56,5 +56,5 @@ DuckBot is a robot, and as such does not like being humanized. DuckBot tells peo
 
 GitHub
 ------
-Run the `!duck` command to have DuckBot give you a link to this GitHub repository.
+Run the `!duck` command to have DuckBot give you a link to this GitHub repository.  
 Run the `!help` command to get a link to this page, brother.
