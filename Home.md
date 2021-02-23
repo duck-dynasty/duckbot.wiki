@@ -6,6 +6,7 @@ Bugs and Features
 * [Day Announcements](#day-announcements)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
+* [Josip Broz Tito](#josip-broz-tito)
 * [DuckBoard](#duckboard)
 * [Robot](#robot)
 * [GitHub](#github)
@@ -27,6 +28,10 @@ DuckBot kindly corrects the spelling of _bitcoin_ to _magic beans_.
 Kubernetes
 ----------
 DuckBot kindly corrects the spelling of _k8s_ to _kubernetes_. Additionally, DuckBot corrects the spelling of _kubernetes_ to _k8s_.
+
+Josip Broz Tito
+---------------
+Heeeyyyy Mr. Tito! DuckBot will react to messages containing the custom `:tito:` emoji with all the country flags of the formally Yugoslavian countries. DuckBot will do the same when someone reacts with `:tito:`.
 
 DuckBoard
 -----
