@@ -9,9 +9,15 @@ Bugs and Features
 * [DuckBoard](#duckboard)
 * [GitHub](#github)
 
+Command Overview
+----------------
+* `!day` - announces the day of the week, see [Day Announcements](#day-announcements)
+* `!duck` - get a link to this repository
+
 Day Announcements
 -----------------
 Every day in the 7am hour, DuckBot will announce to the general channel the current day of the week. If the day is also a statutory holiday, or an otherwise special day, DuckBot will announce that at the same time.
+You can run this on demand using the `!day` command.
 
 Bitcoin
 -------
