@@ -7,6 +7,7 @@ Bugs and Features
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [DuckBoard](#duckboard)
+* [Robot](#robot)
 * [GitHub](#github)
 
 Command Overview
@@ -30,6 +31,10 @@ DuckBot kindly corrects the spelling of _k8s_ to _kubernetes_. Additionally, Duc
 DuckBoard
 -----
 DuckBot has a very small chance to react to any message with 🦆 .
+
+Robot
+-----
+DuckBot is a robot, and as such does not like being humanized. DuckBot tells people to stop thanking a robot when they explicitly thank the robot.
 
 GitHub
 ------
