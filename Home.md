@@ -5,6 +5,7 @@ Bugs and Features
 -----------------
 * [Day Announcements](#day-announcements)
 * [Bitcoin](#bitcoin)
+* [Kubernetes](#kubernetes)
 
 Day Announcements
 -----------------
@@ -13,3 +14,7 @@ Every day in the 7am hour, DuckBot will announce to the general channel the curr
 Bitcoin
 -------
 DuckBot kindly corrects the spelling of _bitcoin_ to _magic beans_.
+
+Kubernetes
+----------
+DuckBot kindly corrects the spelling of _k8s_ to _kubernetes_. Additionally, DuckBot corrects the spelling of _kubernetes_ to _k8s_.
