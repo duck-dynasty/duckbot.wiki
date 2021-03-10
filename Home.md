@@ -4,6 +4,7 @@ DuckBot
 Bugs and Features
 -----------------
 * [Day Announcements](#day-announcements)
+* [Recipe Search](#recipe-search)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [Josip Broz Tito](#josip-broz-tito)
@@ -11,19 +12,24 @@ Bugs and Features
 * [DuckBoard](#duckboard)
 * [Robot](#robot)
 * [GitHub](#github)
-* [Recipe Search](#recipe-search)
 
 Command Overview
 ----------------
 * `!day` - announces the day of the week, see [Day Announcements](#day-announcements)
+* `!recipe` - search for a random recipe, see [Recipe Search](#recipe-search)
 * `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
-* `!recipe` - search for a random recipe, see [Recipe Search](#recipe-search)
 
 Day Announcements
 -----------------
 Every day in the 7am hour, DuckBot will announce to the general channel the current day of the week. If the day is also a statutory holiday, or an otherwise special day, DuckBot will announce that at the same time.
 You can run this on demand using the `!day` command.
+
+Recipe Search
+-------------
+Do you crave a particular food but want an arbitrary recipe?
+* Run the `!recipe` command with an argument to search for a specific recipe with a random result.
+* Run the `!recipe` command with no argument to blindly return any recipe.
 
 Bitcoin
 -------
@@ -60,9 +66,3 @@ GitHub
 ------
 Run the `!duck` command to have DuckBot give you a link to this GitHub repository.  
 Run the `!help` command to get a link to this page, brother.
-
-Recipe Search
--------------
-Do you crave a particular food but want an arbitrary recipe?
-* Run the `!recipe` command with an argument to search for a specific recipe with a random result.
-* Run the `!recipe` command with no argument to blindly return any recipe.
