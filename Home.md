@@ -5,6 +5,7 @@ Bugs and Features
 -----------------
 * [Day Announcements](#day-announcements)
 * [Recipe Search](#recipe-search)
+* [Music](#music)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [Josip Broz Tito](#josip-broz-tito)
@@ -17,6 +18,7 @@ Command Overview
 ----------------
 * `!day` - announces the day of the week, see [Day Announcements](#day-announcements)
 * `!recipe` - search for a random recipe, see [Recipe Search](#recipe-search)
+* `!start`, `!stop` - start or stop playing music, see [Music](#music)
 * `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
 
@@ -30,6 +32,11 @@ Recipe Search
 Do you crave a particular food but want an arbitrary recipe?
 * Run the `!recipe` command with an argument to search for a specific recipe with a random result.
 * Run the `!recipe` command with no argument to blindly return any recipe.
+
+Music
+-----
+DuckBot plays everyone's favourite background noise inside of the _Hangout 1_ voice channel. Use `!start` to summon the bot, and `!stop` to dismiss it.
+
 
 Bitcoin
 -------
