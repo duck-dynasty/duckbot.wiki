@@ -6,6 +6,7 @@ Bugs and Features
 * [Day Announcements](#day-announcements)
 * [Recipe Search](#recipe-search)
 * [Music](#music)
+* [Edits](#edits)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [Josip Broz Tito](#josip-broz-tito)
@@ -36,6 +37,18 @@ Do you crave a particular food but want an arbitrary recipe?
 Music
 -----
 DuckBot plays everyone's favourite background noise inside of the _Hangout 1_ voice channel. Use `!start` to summon the bot, and `!stop` to dismiss it.
+
+Edits
+-----
+If you edit a message, DuckBot will give you a helpful diff of the changes.
+
+> Human: I hate you.
+
+Say that's edited to:
+
+> Human: I don't hate you.  
+> DuckBot: :eyes: @Human  
+> I {+don't +}hate you.
 
 
 Bitcoin
