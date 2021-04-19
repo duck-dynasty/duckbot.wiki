@@ -11,6 +11,7 @@ Bugs and Features
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [Fortune](#fortune)
+* [F1](#formula-one)
 * [Josip Broz Tito](#josip-broz-tito)
 * [Typo Correction](#typo-correction)
 * [DuckBoard](#duckboard)
@@ -105,6 +106,10 @@ DuckBot can give you a random [fortune](https://en.wikipedia.org/wiki/Fortune_(U
 > Many people choose to pipe fortune into the cowsay command, to add more humor to the dialog.
 
 DuckBot is not one of those people, since it's not a people. But the authors are those people.
+
+Formula One
+-----------
+DuckBot gets HYPED UP over posts to the F1 related `#dank` channel, so it reacts to every single message there.
 
 Josip Broz Tito
 ---------------
