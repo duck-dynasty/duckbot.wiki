@@ -10,6 +10,7 @@ Bugs and Features
 * [Edits](#edits)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
+* [Fortune](#fortune)
 * [Josip Broz Tito](#josip-broz-tito)
 * [Typo Correction](#typo-correction)
 * [DuckBoard](#duckboard)
@@ -22,6 +23,7 @@ Command Overview
 * `!recipe` - search for a random recipe, see [Recipe Search](#recipe-search)
 * `!start`, `!stop` - start or stop playing music, see [Music](#music)
 * `!weather` - retrieve weather information, see [Weather](#weather)
+* `!fortune` - gives you a random fortune, told to you by a cow of some kind, see [Fortune](#fortune)
 * `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
 
@@ -96,6 +98,13 @@ DuckBot kindly corrects the spelling of _bitcoin_ to _magic beans_.
 Kubernetes
 ----------
 DuckBot kindly corrects the spelling of _k8s_ to _kubernetes_. Additionally, DuckBot corrects the spelling of _kubernetes_ to _k8s_.
+
+Fortune
+-------
+DuckBot can give you a random [fortune](https://en.wikipedia.org/wiki/Fortune_(Unix)) when you give the `!fortune` command. As the wiki says,
+> Many people choose to pipe fortune into the cowsay command, to add more humor to the dialog.
+
+DuckBot is not one of those people, since it's not a people. But the authors are those people.
 
 Josip Broz Tito
 ---------------
