@@ -10,7 +10,7 @@ Bugs and Features
 * [Edits](#edits)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
-* [Fortune](#fortune)
+* [Fortunes](#fortunes)
 * [F1](#formula-one)
 * [Josip Broz Tito](#josip-broz-tito)
 * [Typo Correction](#typo-correction)
@@ -24,7 +24,8 @@ Command Overview
 * `!recipe` - search for a random recipe, see [Recipe Search](#recipe-search)
 * `!start`, `!stop` - start or stop playing music, see [Music](#music)
 * `!weather` - retrieve weather information, see [Weather](#weather)
-* `!fortune` - gives you a random fortune, told to you by a cow of some kind, see [Fortune](#fortune)
+* `!8ball` - gives you a magic eight ball style fortune, see [Fortunes](#fortunes)
+* `!fortune` - gives you a random fortune, told to you by a cow of some kind, see [Fortunes](#fortunes)
 * `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
 
@@ -100,8 +101,13 @@ Kubernetes
 ----------
 DuckBot kindly corrects the spelling of _k8s_ to _kubernetes_. Additionally, DuckBot corrects the spelling of _kubernetes_ to _k8s_.
 
-Fortune
--------
+Fortunes
+--------
+You can ask DuckBot to read from it's magic eight ball.
+> Human: !8ball am I also a robot?  
+> DuckBot: Human, my 🔮 says:
+>  >  Nope.
+
 DuckBot can give you a random [fortune](https://en.wikipedia.org/wiki/Fortune_(Unix)) when you give the `!fortune` command. As the wiki says,
 > Many people choose to pipe fortune into the cowsay command, to add more humor to the dialog.
 
