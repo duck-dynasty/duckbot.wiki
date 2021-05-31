@@ -12,7 +12,9 @@ If you edit a message, DuckBot will give you a helpful diff of the changes.
 
 Say that's edited to:
 
-> Human: I don't hate you.  
+> Human: I don't hate you.
+
+Then DuckBot will respond with the following message (it is deleted after a short period).
 > DuckBot: :eyes: @Human  
 > I {+don't +}hate you.
 
