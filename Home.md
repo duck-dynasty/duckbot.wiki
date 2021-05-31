@@ -42,7 +42,7 @@ Do you crave a particular food but want an arbitrary recipe?
 
 Music
 -----
-DuckBot plays everyone's favourite background noise inside of the _Hangout 1_ voice channel. Use `!start` to summon the bot, and `!stop` to dismiss it.
+DuckBot plays everyone's favourite background noise inside whatever voice channel you're in. Use `!start` to summon the bot, and `!stop` to dismiss it.
 
 Weather
 -------
