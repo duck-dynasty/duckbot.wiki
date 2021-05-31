@@ -2,17 +2,19 @@
 
 Command Overview
 ----------------
-* `!day` - announces the day of the week, see [Day Announcements](#day-announcements)
-* `!recipe` - search for a random recipe, see [Recipe Search](#recipe-search)
-* `!start`, `!stop` - start or stop playing music, see [Music](#music)
-* `!weather` - retrieve weather information, see [Weather](#weather)
-* `!8ball` - gives you a magic eight ball style fortune, see [Fortunes](#fortunes)
-* `!fortune` - gives you a random fortune, told to you by a cow of some kind, see [Fortunes](#fortunes)
-* `!dog` - display a random dog image, see [Dogs](#dogs)
-* `!roll` or `!r` - rolls Dungeons and Dragons style dice, see [Dice](#dice)
-* `!help` - get a link to this wiki page
-* `!duck` - get a link to this repository
 
+| Command | Description |
+|:-:|-|
+| [`!day`](#day-announcements) | announces the current day of the week |
+| [`!recipe`](#recipe-search) | search for a random recipe |
+| [`!start`, `!stop`](#music) | start or stop playing music |
+| [`!weather`](#weather) | retrieve weather information |
+| `!8ball` | get a magic eight ball style fortune |
+| `!fortune` | get a random fortune told to you by a cow |
+| `!dog` | displays a random dog photo |
+| [`!roll`](#dice) | rolls Dungeons and Dragons style dice |
+| `!help` | gives a link to this wiki |
+| `!duck` | gives a link to this repo |
 
 Day Announcements
 -----------------
@@ -63,22 +65,6 @@ Here's an example usage:
 > Human: !weather set london ca 2  
 > DuckBot: Location saved! London, CA, geolocation = (42.983391, -81.23304)
 
-Fortunes
---------
-You can ask DuckBot to read from it's magic eight ball.
-> Human: !8ball am I also a robot?  
-> DuckBot: Human, my 🔮 says:
->  >  Nope.
-
-DuckBot can give you a random [fortune](https://en.wikipedia.org/wiki/Fortune_(Unix)) when you give the `!fortune` command. As the wiki says,
-> Many people choose to pipe fortune into the cowsay command, to add more humor to the dialog.
-
-DuckBot is not one of those people, since it's not a people. But the authors are those people.
-
-Dogs
-----
-DuckBot will give you a random dog image in response to the `!dog` command. That's it.
-
 Dice
 ----
 DuckBot will roll Dungeons and Dragons style dice for you. See [dice syntax](https://d20.readthedocs.io/en/latest/start.html#dice-syntax) for the full list of what is possible.
@@ -86,8 +72,3 @@ DuckBot will roll Dungeons and Dragons style dice for you. See [dice syntax](htt
 > Human: !roll 1d20  
 > DuckBot: Rolls: 1d20 (3)  
 > Total: 3
-
-GitHub
-------
-Run the `!duck` command to have DuckBot give you a link to this GitHub repository.  
-Run the `!help` command to get a link to this page, brother.
