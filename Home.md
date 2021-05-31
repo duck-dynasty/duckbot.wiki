@@ -3,5 +3,5 @@ DuckBot
 
 DuckBot is many things.
 
-* [Commands](Commands)
-* [Events](Events)
+* [Commands](Commands) - responds to `!` commands
+* [Events/Tasks](Events) - respond to message events or scheduled tasks
