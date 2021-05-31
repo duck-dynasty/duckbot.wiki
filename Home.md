@@ -8,6 +8,7 @@ Bugs and Features
 * [Music](#music)
 * [Weather](#weather)
 * [Edits](#edits)
+* [Haiku](#haiku)
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [Fortunes](#fortunes)
@@ -97,6 +98,9 @@ Say that's edited to:
 > DuckBot: :eyes: @Human  
 > I {+don't +}hate you.
 
+Haiku
+-----
+DuckBot will let you know if a message is a 5/7/5 haiku.
 
 Bitcoin
 -------
