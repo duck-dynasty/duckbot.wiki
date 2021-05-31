@@ -11,6 +11,7 @@ Bugs and Features
 * [Bitcoin](#bitcoin)
 * [Kubernetes](#kubernetes)
 * [Fortunes](#fortunes)
+* [Dogs](#dogs)
 * [F1](#formula-one)
 * [Age of Empires](#age-of-empires)
 * [Josip Broz Tito](#josip-broz-tito)
@@ -27,6 +28,7 @@ Command Overview
 * `!weather` - retrieve weather information, see [Weather](#weather)
 * `!8ball` - gives you a magic eight ball style fortune, see [Fortunes](#fortunes)
 * `!fortune` - gives you a random fortune, told to you by a cow of some kind, see [Fortunes](#fortunes)
+* `!dog` - display a random dog image, see [Dogs](#dogs)
 * `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
 
@@ -113,6 +115,10 @@ DuckBot can give you a random [fortune](https://en.wikipedia.org/wiki/Fortune_(U
 > Many people choose to pipe fortune into the cowsay command, to add more humor to the dialog.
 
 DuckBot is not one of those people, since it's not a people. But the authors are those people.
+
+Dogs
+----
+DuckBot will give you a random dog image in response to the `!dog` command. That's it.
 
 Formula One
 -----------
