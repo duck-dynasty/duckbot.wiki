@@ -1,3 +1,6 @@
+Messages
+========
+
 Message Edits
 -------------
 If you edit a message, DuckBot will give you a helpful diff of the changes.
@@ -55,3 +58,11 @@ DuckBot has a very small chance to react to any message with 🦆 .
 Robot
 -----
 DuckBot is a robot, and as such does not like being humanized. DuckBot tells people to stop thanking a robot when they explicitly thank the robot.
+
+
+Scheduled Tasks
+===============
+
+Day Announcements
+-----------------
+Every day in the 7am hour, DuckBot will announce to the general channel the current day of the week. If the day is also a statutory holiday, or an otherwise special day, DuckBot will announce that at the same time. You can run this on demand using the `!day` command.
