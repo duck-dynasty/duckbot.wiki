@@ -31,7 +31,7 @@ Command Overview
 
 Day Announcements
 -----------------
-Every day in the 7am hour, DuckBot will announce to the general channel the current day of the week. If the day is also a statutory holiday, or an otherwise special day, DuckBot will announce that at the same time.
+Every day in the 7am hour, DuckBot will announce to the general channel the current day of the week. If the day is also a statutory holiday, or an otherwise special day, DuckBot will announce that at the same time. Sometimes, DuckBot will also send a dog photo or a gif.
 You can run this on demand using the `!day` command.
 
 Recipe Search
