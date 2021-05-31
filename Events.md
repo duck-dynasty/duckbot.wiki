@@ -1,5 +1,8 @@
-Messages
-========
+* [Message Responses](#message-responses)
+* [Scheduled Tasks](#scheduled-tasks)
+
+Message Responses
+=================
 
 Message Edits
 -------------
