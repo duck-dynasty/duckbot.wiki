@@ -12,6 +12,7 @@ Bugs and Features
 * [Kubernetes](#kubernetes)
 * [Fortunes](#fortunes)
 * [F1](#formula-one)
+* [Age of Empires](#age-of-empires)
 * [Josip Broz Tito](#josip-broz-tito)
 * [Typo Correction](#typo-correction)
 * [DuckBoard](#duckboard)
@@ -116,6 +117,13 @@ DuckBot is not one of those people, since it's not a people. But the authors are
 Formula One
 -----------
 DuckBot gets HYPED UP over posts to the F1 related `#dank` channel, so it reacts to every single message there.
+
+Age of Empires
+--------------
+DuckBot will replace any [Age of Empires II taunts](https://ageofempires.fandom.com/wiki/Taunts#Full_list_of_taunts) with their text expansion. For example,
+
+> Human: 2  
+> DuckBot: @Human > 2: No.
 
 Josip Broz Tito
 ---------------
