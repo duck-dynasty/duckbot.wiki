@@ -13,6 +13,7 @@ Bugs and Features
 * [Fortunes](#fortunes)
 * [Dogs](#dogs)
 * [F1](#formula-one)
+* [Dice](#dice)
 * [Age of Empires](#age-of-empires)
 * [Josip Broz Tito](#josip-broz-tito)
 * [Typo Correction](#typo-correction)
@@ -29,6 +30,7 @@ Command Overview
 * `!8ball` - gives you a magic eight ball style fortune, see [Fortunes](#fortunes)
 * `!fortune` - gives you a random fortune, told to you by a cow of some kind, see [Fortunes](#fortunes)
 * `!dog` - display a random dog image, see [Dogs](#dogs)
+* `!roll` or `!r` - rolls Dungeons and Dragons style dice
 * `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
 
@@ -119,6 +121,14 @@ DuckBot is not one of those people, since it's not a people. But the authors are
 Dogs
 ----
 DuckBot will give you a random dog image in response to the `!dog` command. That's it.
+
+Dice
+----
+DuckBot will roll Dungeons and Dragons style dice for you. See [dice syntax](https://d20.readthedocs.io/en/latest/start.html#dice-syntax) for the full list of what is possible.
+
+> Human: !roll 1d20  
+> DuckBot: Rolls: 1d20 (3)  
+> Total: 3
 
 Formula One
 -----------
