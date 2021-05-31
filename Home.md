@@ -1,6 +1,8 @@
 DuckBot
 =======
 
+* [Commands](Commands)
+
 Bugs and Features
 -----------------
 * [Day Announcements](#day-announcements)
