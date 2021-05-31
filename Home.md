@@ -31,7 +31,7 @@ Command Overview
 * `!8ball` - gives you a magic eight ball style fortune, see [Fortunes](#fortunes)
 * `!fortune` - gives you a random fortune, told to you by a cow of some kind, see [Fortunes](#fortunes)
 * `!dog` - display a random dog image, see [Dogs](#dogs)
-* `!roll` or `!r` - rolls Dungeons and Dragons style dice
+* `!roll` or `!r` - rolls Dungeons and Dragons style dice, see [Dice](#dice)
 * `!help` - get a link to this wiki page
 * `!duck` - get a link to this repository
 
