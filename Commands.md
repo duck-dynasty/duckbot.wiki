@@ -3,7 +3,7 @@
 Command Overview
 ----------------
 
-| Command | Description |
+| Command | Summary |
 |:-:|-|
 | [`!day`](#day-announcements) | announces the current day of the week |
 | [`!recipe`](#recipe-search) | search for a random recipe |
