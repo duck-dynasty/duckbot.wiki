@@ -13,6 +13,7 @@ Command Overview
 | `!fortune` | get a random fortune told to you by a cow |
 | `!dog` | displays a random dog photo |
 | `!ascii` | renders text as ascii art |
+| `!mock` | converts text into MoCkInG tExT |
 | [`!roll`](#dice) | rolls Dungeons and Dragons style dice |
 | `!coin` | flips a coin. in real life |
 | `!help` | gives a link to this wiki |
