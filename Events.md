@@ -52,7 +52,7 @@ DuckBot will attempt to correct typos a user's previous message when they send _
 > Human: I wanted to eat teh duck wiht thier creamy sauce.  
 > Human: fuck  
 > DuckBot:
->    > I wanted to eat the duck with their creamy sauce.  
+>    > I wanted to eat the duck with their creamy sauce.
 >
 > There, I fixed it for you, @Human!
 
